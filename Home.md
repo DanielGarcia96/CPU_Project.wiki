@@ -1,7 +1,7 @@
 Welcome to the CPU_Project wiki!
 
 
-Help with CMake:
+Help with CMake (Unix Version):
 
 1. Install CMake (should be a tutorial for that online)
 2. In the source folder, there's a file called "CMakeLists.txt". That defines what executable is being built and what it's dependencies are.
